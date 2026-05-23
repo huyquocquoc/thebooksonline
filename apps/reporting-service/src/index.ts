@@ -5,7 +5,7 @@ import { topics, type OrderPlacedEvent } from "@thebooksonline/shared";
 
 const app = express();
 const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL ?? "postgres://app:app@localhost:5432/thebooksonline"
+  connectionString: process.env.DATABASE_URL ?? "postgres://app:app@localhost:5438/thebooksonline"
 });
 
 app.get("/health", (_req, res) => {

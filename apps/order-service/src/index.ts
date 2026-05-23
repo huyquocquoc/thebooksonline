@@ -6,7 +6,7 @@ import { topics, type OrderPlacedEvent, type PaymentEvent } from "@thebooksonlin
 
 const app = express();
 const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL ?? "postgres://app:app@localhost:5432/thebooksonline"
+  connectionString: process.env.DATABASE_URL ?? "postgres://app:app@localhost:5438/thebooksonline"
 });
 const kafka = new Kafka({
   clientId: "order-service",

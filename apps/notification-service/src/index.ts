@@ -3,7 +3,7 @@ import pg from "pg";
 import { topics, type OrderPlacedEvent } from "@thebooksonline/shared";
 
 const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL ?? "postgres://app:app@localhost:5432/thebooksonline"
+  connectionString: process.env.DATABASE_URL ?? "postgres://app:app@localhost:5438/thebooksonline"
 });
 
 const kafka = new Kafka({
